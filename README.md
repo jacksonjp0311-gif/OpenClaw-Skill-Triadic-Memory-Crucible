@@ -1,5 +1,6 @@
 # OpenClaw Skill · Triadic Memory Crucible
-<img width="789" height="915" alt="image" src="https://github.com/user-attachments/assets/e4e6574a-56ba-4f97-848f-5d61a88227bc" />
+<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/e48320ae-08d8-41be-b700-83f0c5786cd4" />
+
 
 The Triadic Memory Crucible is a portable OpenClaw skill that turns any operator diary in `%USERPROFILE%\.openclaw\workspace\memory` (or `~/.openclaw/workspace/memory`) into a deterministic telemetry source for the ASTS Control Kernel. It ingests Markdown journals, scores alignment vs. drift using weighted lexicons, hashes every snapshot, and injects `memory_*` metrics directly into `theta`. The repository ships with both a slim bridge bundle and a full ASTS mirror so other operators can adopt or extend the stack without touching your live environment.
 
